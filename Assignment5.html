@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Assignment5_Tables</title>
+<style>
+	@font-face {
+		font-family: Raleway;
+		src: url("raleway.ttf");
+		font-family: HV Regular;
+		src: url("hvregular.ttf");
+	} table {
+		align-content: center;
+		margin: 0 auto;
+		border: 4px solid gray;
+		font: 35px/1.4em Raleway, sans-serif;
+		border-collapse: collapse;
+	} tr:nth-child(odd) {
+		background: #BB958F;
+	} td, th {
+		padding: 40px 150px;
+	} #banner {
+        width: 100%;
+		height: 650px;
+	} ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 40pt/2.0em Raleway, sans-serif;
+        list-style: none;
+        float: left;
+        width: 100%;
+        height: 100px;
+        text-align: center;
+        background: #9BA175;
+	}.horizontal-list {
+			display: flex;
+			gap: 3px;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: #FCF8F0;
+	} .floating-img {
+		border-radius: 500px;
+		margin: 10px 24px 24px 0px;
+		width: 600px;
+		padding-left: 60px;
+		padding-top: 30px;
+	} .floating-img2 {
+		border-radius: 500px;
+		margin: 10px 0px 24px 24px;
+		width: 600px;
+		padding-left: 60px;
+		padding-top: 10px;
+	} .tablelist {
+		width: 100%;
+		height: 1500px;
+		float: left;
+		padding-top: 100px;
+		background: #FCF8F0;
+	} .artistphoto {
+		display: flex;
+		align-items: flex-end;
+	} .artist-text {
+		margin-bottom: 10px;
+		text-align: left;
+	} .contactphoto {
+		display: flex;
+		align-items: flex-end;
+		justify-content: flex-end;
+	} .contact-text {
+		margin-bottom: 10px;
+		text-align: right;
+	} .contact-text h2,
+	  .contact-text p {
+	 text-align: right;
+	
+	} h2 {
+		font: italic 100pt/.1em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
+	} p {
+		font: 35pt/3em Raleway, sans-serif;
+		text-align: left;
+		margin: -80px 0 0 0;
+	} h1 {
+		font: 100pt/.1em HV Regular, serif;
+		text-align: center;
+		margin: 0x;
+	
+	}
+</style>
+</head>
+
+<body>
+	<img id="banner" src="resourcesbanner.jpg" />
+	<div>
+        <ul class="horizontal-list">
+		    <li>HOME</li>
+            <li>ABOUT</li>
+			<li>PORTFOLIO</li>
+			<li>RESOURCES</li>
+			<li>CONTACT</li>
+        </ul>
+	</div>
+	<div class="artistphoto">
+		<img class="floating-img" src="artistphoto.jpg" />
+		<div class="artist-text">
+		<h2>About the Artist</h2>
+		<p>LEARN MORE HERE</p>
+		</div>
+	</div>
+		<div class="contactphoto">
+		<div class="contact-text">
+		<h2>Let's Connect</h2>
+		<p>INQUIRIES, COLLABS, &amp; BEYOND</p>
+		</div>
+		<img class="floating-img2" src="contactctaphoto.jpg" />
+	</div>
+	<div class="tablelist">
+		<br/>
+	<table>
+	   <tr>
+		  <th colspan ="3"> RESOURCE LIST</th>
+	   </tr>
+		<tr>
+		   <th>RESOURCE</th>
+		   <th>WEBSITE</th>
+		   <th>INSTAGRAM</th>
+	   </tr>
+		<tr>
+		   <td>Gabrielle Paige Photography</td>
+		   <td>gabriellepaigephotography.com</td>
+		   <td>@gabriellepaigephotography</td>
+	   </tr>
+	   <tr>
+		   <td>Designer Briefs</td>
+		   <td>designerbriefs.me</td>
+		   <td>@designerbriefs</td>
+	   </tr>
+	   <tr>
+		   <td>Creative Market</td>
+		   <td>creativemarket.com</td>
+		   <td>@creativemarket</td>
+	   </tr>
+	   <tr>
+		   <td>Blick Las Vegas</td>
+		   <td>dickblick.com</td>
+		   <td>@blicklasvegas</td>
+	   </tr>
+	   <tr>
+		   <td>Creative Live</td>
+		   <td>creativelive.com</td>
+		   <td>@creativelive</td>
+	   </tr>
+	</table>
+  </div>
+</body>
